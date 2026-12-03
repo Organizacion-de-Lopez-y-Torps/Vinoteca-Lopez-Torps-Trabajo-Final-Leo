@@ -2,8 +2,10 @@
 
 Trabajo Práctico N.º 2 — tienda de vinos con carrito y pago simulado.
 
-**Integrantes:** Santiago Lopez y Mateo Thorps  
-**Materia:** Proyecto y Desarrollo de Software para Plataformas Móviles  
+**Integrantes:** Santiago Lopez y Mateo Thorps
+
+**Materia:** Proyecto y Desarrollo de Software para Plataformas Móviles
+
 **Docente:** Prof. Leonardo Martínez
 
 Esta versión reducida conserva los requisitos centrales del TP: catálogo de 20 vinos, filtro por categoría, detalle dinámico, carrito compartido, checkout simulado y comprobante. No procesa pagos reales.
@@ -21,7 +23,7 @@ Desde la raíz del proyecto, preparar el backend:
 
 ```bash
 python3 -m venv backend/.venv
-backend/.venv/bin/python -m pip install -r backend/requirements-dev.txt
+backend/.venv/bin/python -m pip install -r backend/requirements.txt
 backend/.venv/bin/python -m uvicorn backend.main:app --host 0.0.0.0 --port 3001
 ```
 
