@@ -1,0 +1,17 @@
+node_modules/
+frontend/.expo/
+frontend/dist/
+frontend/web-build/
+backend/.venv/
+backend/data/
+__pycache__/
+*.pyc
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.env
+.env.local
+.env.*.local
+backend/.env
+.vercel/
+.DS_Store
