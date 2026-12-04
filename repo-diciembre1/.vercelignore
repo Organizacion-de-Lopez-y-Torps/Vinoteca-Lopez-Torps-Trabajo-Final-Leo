@@ -1,0 +1,17 @@
+.git/
+node_modules/
+frontend/node_modules/
+.expo/
+frontend/.expo/
+dist/
+frontend/dist/
+backend/.venv/
+backend/data/
+backend/.env
+.env
+.env.local
+.env.*.local
+**/__pycache__/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm

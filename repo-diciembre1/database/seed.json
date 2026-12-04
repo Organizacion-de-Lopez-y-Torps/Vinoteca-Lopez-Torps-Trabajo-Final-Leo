@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "nombre": "Uvita Tinto",
+    "descripcion": "Vino argentino. Tetra Brik de 1 litro. Imagen ilustrativa: no representa el envase de la marca. Precio de demostración para una compra simulada.",
+    "precio": 180000,
+    "imagen": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=80",
+    "categoria": "Tintos",
+    "stock": 11
+  },
+  {
+    "id": 2,
+    "nombre": "Termidor Tinto",
+    "descripcion": "Vino argentino. Tetra Brik de 1 litro. Imagen ilustrativa: no representa el envase de la marca. Precio de demostración para una compra simulada.",
+    "precio": 170000,
+    "imagen": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=80",
+    "categoria": "Tintos",
+    "stock": 12
+  },
+  {
+    "id": 3,
+    "nombre": "Toro Tinto",
+    "descripcion": "Vino argentino. Tetra Brik de 1 litro. Imagen ilustrativa: no representa el envase de la marca. Precio de demostración para una compra simulada.",
+    "precio": 190000,
+    "imagen": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=80",
+    "categoria": "Tintos",
+    "stock": 13
+  },
+  {
+    "id": 4,
+    "nombre": "Santa Julia Malbec",
+    "descripcion": "Vino argentino. Botella de 750 ml. Imagen ilustrativa: no representa el envase de la marca. Precio de demostración para una compra simulada.",
+    "precio": 650000,
+    "imagen": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=80",
+    "categoria": "Tintos",
+    "stock": 14
+  },
+  {
+    "id": 5,
+    "nombre": "Santa Julia Cabernet Sauvignon",
+    "descripcion": "Vino argentino. Botella de 750 ml. Imagen ilustrativa: no representa el envase de la marca. Precio de demostración para una compra simulada.",
+    "precio": 650000,
+    "imagen": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=80",
+    "categoria": "Tintos",
+    "stock": 15
+  },
+  {
+    "id": 6,
+    "nombre": "Don Valentín Lacrado Tinto",
+    "descripcion": "Vino argentino. Botella de 750 ml. Imagen ilustrativa: no representa el envase de la marca. Precio de demostración para una compra simulada.",
+    "precio": 420000,
+    "imagen": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=80",
+    "categoria": "Tintos",
+    "stock": 16
+  },
+  {
+    "id": 7,
+    "nombre": "Uvita Blanco",
+    "descripcion": "Vino argentino. Tetra Brik de 1 litro. Imagen ilustrativa: no representa el envase de la marca. Precio de demostración para una compra simulada.",
+    "precio": 180000,
+    "imagen": "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=900&q=80",
+    "categoria": "Blancos",
+    "stock": 17
+  },
+  {
+    "id": 8,
+    "nombre": "Termidor Blanco",
+    "descripcion": "Vino argentino. Tetra Brik de 1 litro. Imagen ilustrativa: no representa el envase de la marca. Precio de demostración para una compra simulada.",
+    "precio": 170000,
+    "imagen": "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=900&q=80",
+    "categoria": "Blancos",
+    "stock": 18
+  },
+  {
+    "id": 9,
+    "nombre": "Toro Blanco",
+    "descripcion": "Vino argentino. Tetra Brik de 1 litro. Imagen ilustrativa: no representa el envase de la marca. Precio de demostración para una compra simulada.",
+    "precio": 190000,
+    "imagen": "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=900&q=80",
+    "categoria": "Blancos",
+    "stock": 19
+  },
+  {
+    "id": 10,
+    "nombre": "Santa Julia Chardonnay",
+    "descripcion": "Vino argentino. Botella de 750 ml. Imagen ilustrativa: no representa el envase de la marca. Precio de demostración para una compra simulada.",
+    "precio": 650000,
+    "imagen": "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=900&q=80",
+    "categoria": "Blancos",
+    "stock": 20
+  },
+  {
+    "id": 11,
+    "nombre": "López Rosado",
+    "descripcion": "Vino argentino. Botella de 750 ml. Imagen ilustrativa: no representa el envase de la marca. Precio de demostración para una compra simulada.",
+    "precio": 450000,
+    "imagen": "https://images.unsplash.com/photo-1516594798947-e65505dbb29d?auto=format&fit=crop&w=900&q=80",
+    "categoria": "Rosados",
+    "stock": 21
+  },
+  {
+    "id": 12,
+    "nombre": "Santa Julia Syrah Rosé",
+    "descripcion": "Vino argentino. Botella de 750 ml. Imagen ilustrativa: no representa el envase de la marca. Precio de demostración para una compra simulada.",
+    "precio": 650000,
+    "imagen": "https://images.unsplash.com/photo-1516594798947-e65505dbb29d?auto=format&fit=crop&w=900&q=80",
+    "categoria": "Rosados",
+    "stock": 22
+  },
+  {
+    "id": 13,
+    "nombre": "Norton Rosado",
+    "descripcion": "Vino argentino. Botella de 750 ml. Imagen ilustrativa: no representa el envase de la marca. Precio de demostración para una compra simulada.",
+    "precio": 500000,
+    "imagen": "https://images.unsplash.com/photo-1516594798947-e65505dbb29d?auto=format&fit=crop&w=900&q=80",
+    "categoria": "Rosados",
+    "stock": 23
+  },
+  {
+    "id": 14,
+    "nombre": "Trapiche Malbec",
+    "descripcion": "Vino argentino. Botella de 750 ml. Imagen ilustrativa: no representa el envase de la marca. Precio de demostración para una compra simulada.",
+    "precio": 550000,
+    "imagen": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=80",
+    "categoria": "Tintos",
+    "stock": 24
+  },
+  {
+    "id": 15,
+    "nombre": "Finca Las Moras Malbec",
+    "descripcion": "Vino argentino. Botella de 750 ml. Imagen ilustrativa: no representa el envase de la marca. Precio de demostración para una compra simulada.",
+    "precio": 450000,
+    "imagen": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=80",
+    "categoria": "Tintos",
+    "stock": 10
+  },
+  {
+    "id": 16,
+    "nombre": "Alma Mora Malbec",
+    "descripcion": "Vino argentino. Botella de 750 ml. Imagen ilustrativa: no representa el envase de la marca. Precio de demostración para una compra simulada.",
+    "precio": 600000,
+    "imagen": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=80",
+    "categoria": "Tintos",
+    "stock": 11
+  },
+  {
+    "id": 17,
+    "nombre": "Santa Julia Chenin Dulce Natural",
+    "descripcion": "Vino argentino. Botella de 750 ml. Imagen ilustrativa: no representa el envase de la marca. Precio de demostración para una compra simulada.",
+    "precio": 700000,
+    "imagen": "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=900&q=80",
+    "categoria": "Dulces",
+    "stock": 12
+  },
+  {
+    "id": 18,
+    "nombre": "Cosecha Tardía Norton Blanco",
+    "descripcion": "Vino argentino. Botella de 750 ml. Imagen ilustrativa: no representa el envase de la marca. Precio de demostración para una compra simulada.",
+    "precio": 500000,
+    "imagen": "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=900&q=80",
+    "categoria": "Dulces",
+    "stock": 13
+  },
+  {
+    "id": 19,
+    "nombre": "Colón Malbec",
+    "descripcion": "Vino argentino. Botella de 750 ml. Imagen ilustrativa: no representa el envase de la marca. Precio de demostración para una compra simulada.",
+    "precio": 350000,
+    "imagen": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=80",
+    "categoria": "Tintos",
+    "stock": 14
+  },
+  {
+    "id": 20,
+    "nombre": "San Felipe Tinto",
+    "descripcion": "Vino argentino. Botella de 750 ml. Imagen ilustrativa: no representa el envase de la marca. Precio de demostración para una compra simulada.",
+    "precio": 450000,
+    "imagen": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=80",
+    "categoria": "Tintos",
+    "stock": 15
+  }
+]

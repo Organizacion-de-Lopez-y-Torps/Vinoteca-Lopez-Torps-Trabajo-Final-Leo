@@ -1,0 +1,32 @@
+import { StyleSheet } from 'react-native';
+
+export const estilos = StyleSheet.create({
+  pantalla: { flex: 1, backgroundColor: '#F5F1E9' },
+  contenido: { padding: 18, gap: 14, maxWidth: 760, width: '100%', alignSelf: 'center' },
+  bloque: { gap: 12, paddingVertical: 10 },
+  titulo: { color: '#302522', fontSize: 27, fontWeight: '700' },
+  subtitulo: { color: '#302522', fontSize: 18, fontWeight: '700' },
+  texto: { color: '#665A52', fontSize: 15, lineHeight: 22 },
+  precio: { color: '#713B45', fontSize: 18, fontWeight: '700' },
+  etiqueta: { color: '#6B704F', fontSize: 12, fontWeight: '700' },
+  tarjetaProducto: {
+    flexDirection: 'row', alignItems: 'center', gap: 14, padding: 12, marginBottom: 12,
+    borderRadius: 12, backgroundColor: '#FFFEFB', borderWidth: 1, borderColor: '#E8E0D5',
+  },
+  imagenCatalogo: { width: 88, height: 112, borderRadius: 8, backgroundColor: '#EEE8DE' },
+  imagenDetalle: { width: '100%', height: 260, borderRadius: 12, backgroundColor: '#EEE8DE' },
+  flexible: { flex: 1, gap: 6 },
+  boton: { minHeight: 44, justifyContent: 'center', alignItems: 'center', padding: 12, borderRadius: 9, backgroundColor: '#713B45' },
+  botonSecundario: { backgroundColor: '#EAE3D8' },
+  botonDeshabilitado: { opacity: 0.55 },
+  textoBoton: { color: '#FFFEFB', fontSize: 15, fontWeight: '700', textAlign: 'center' },
+  textoBotonSecundario: { color: '#4D3437' },
+  entrada: { padding: 12, borderWidth: 1, borderColor: '#DDD3C7', borderRadius: 9, backgroundColor: '#FFFEFB', fontSize: 15 },
+  error: { color: '#9C3434', fontSize: 15 },
+  centrado: { flex: 1, justifyContent: 'center', alignItems: 'center', padding: 24, gap: 16, backgroundColor: '#F5F1E9' },
+  panel: { flex: 1, justifyContent: 'center', gap: 14, padding: 24, backgroundColor: '#F5F1E9' },
+  fila: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 12 },
+  superposicion: { flex: 1, justifyContent: 'center', padding: 24, backgroundColor: 'rgba(0,0,0,0.5)' },
+  modal: { gap: 14, padding: 24, borderRadius: 14, backgroundColor: '#FFFEFB' },
+  presionado: { opacity: 0.8 },
+});
