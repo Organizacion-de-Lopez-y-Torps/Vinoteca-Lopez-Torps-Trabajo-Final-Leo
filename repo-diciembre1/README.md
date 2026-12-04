@@ -1,4 +1,4 @@
-# Vinoteca López & Torps Simple
+# Vinoteca López & Torps
 
 Trabajo Práctico N.º 2 — tienda de vinos con carrito y pago simulado.
 
